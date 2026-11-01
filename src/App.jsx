@@ -110,6 +110,11 @@ const EDUCATIONS = [
     title: "Embedded Systems and Internet of Things",
     place: "ISSAT Sousse",
   },
+  {
+    date: "September 2026 – present",
+    title: "Engineeting student",
+    place: "TEK-UP",
+  },
 ];
 
 const EXPERIENCES = [

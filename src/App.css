@@ -398,10 +398,7 @@ header ul i {
   background: linear-gradient(to right, #983700, #572f1a);
 }
 
-.education li,
-.experience li {
-  list-style-type: circle;
-}
+
 
 .education p,
 .education li,
