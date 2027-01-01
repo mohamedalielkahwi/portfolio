@@ -369,7 +369,7 @@ export default function App() {
               <a href="https://github.com/mohamedalielkahwi">
                 <i className="fa-brands fa-github"></i>
               </a>
-              <a href="mailto:mohamedalielakhwi@gmail.com">
+              <a href="mailto:mohamedalielkahwi@gmail.com">
                 <i className="fa-solid fa-envelope"></i>
               </a>
               <a href="tel:+21623448499">
@@ -461,7 +461,7 @@ function QuickLinks() {
     {
       id: "email",
       label: "Email",
-      href: "mailto:mohamedalielakhwi@gmail.com",
+      href: "mailto:mohamedalielkahwi@gmail.com",
       icon: "fa-solid fa-envelope",
     },
     {
